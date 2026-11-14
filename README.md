@@ -2,7 +2,7 @@
 
 **Generate 8-week themed social media calendars from brand context.**
 
-Built from proven CMO workflow (WRS 8-week calendar, Mar 2026). Input brand info, get 24-32 platform-specific posts with hooks, angles, and CTAs.
+Built from a proven CMO workflow (a real 8-week, multi-brand calendar, Mar 2026). Input brand info, get 24-32 platform-specific posts with hooks, angles, and CTAs.
 
 ## Quick Start
 
@@ -92,7 +92,7 @@ MIT License. Free to use, modify, distribute.
 
 Triton (@TritonWags)  
 Email: tritonwags@gmail.com  
-Built from: WRS 8-week social calendar workflow (Mar 2026)
+Built from: a real 8-week, multi-brand social calendar workflow (Mar 2026)
 
 ## Support
 

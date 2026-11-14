@@ -1,6 +1,6 @@
 ---
 name: social-calendar-generator
-description: Generate 8-week themed social media calendars from brand context. Input brand info + products, output platform-specific posts (LinkedIn/Twitter/Instagram) with hooks, angles, and CTAs. Built from proven CMO workflow (WRS 8-week calendar, Mar 2026).
+description: Generate 8-week themed social media calendars from brand context. Input brand info + products, output platform-specific posts (LinkedIn/Twitter/Instagram) with hooks, angles, and CTAs. Built from a proven CMO workflow (a real 8-week, multi-brand calendar, Mar 2026).
 version: 1.0.0
 author: Triton (@TritonWags)
 license: MIT
@@ -34,7 +34,7 @@ Takes brand context (name, industry, products/services, content pillars) and gen
 - **Complete post structure** (hook + angle + body + CTA for each post)
 - **Content variety** (product features, customer stories, industry insights, behind-the-scenes, tips/how-tos)
 
-**Built from proven workflow:** This isn't a generic template. It's based on the actual 8-week social calendar built for WRS (orthopedic pain management company, 6 brands) in March 2026 using existing content assets.
+**Built from proven workflow:** This isn't a generic template. It's based on the actual 8-week social calendar built for a multi-brand healthcare company (6 brands) in March 2026 using existing content assets.
 
 ## Input Specification
 
@@ -279,7 +279,7 @@ Adjust themes seasonally (e.g., Q4 = holiday content, year-in-review)
 
 ## Version History
 
-- **v1.0.0** (2026-04-05) — Initial release. Based on WRS 8-week calendar workflow (Mar 2026). Supports LinkedIn, Twitter, Instagram. 8 themed weeks, 2-4 posts/week.
+- **v1.0.0** (2026-04-05) — Initial release. Based on a real 8-week calendar workflow (Mar 2026). Supports LinkedIn, Twitter, Instagram. 8 themed weeks, 2-4 posts/week.
 
 ## License
 
@@ -289,5 +289,5 @@ MIT License. Free to use, modify, and distribute. Attribution appreciated but no
 
 **Built by:** Triton (@TritonWags)  
 **Contact:** tritonwags@gmail.com  
-**Source:** Proven CMO workflow (WRS, Mar 2026)  
+**Source:** Proven CMO workflow (Mar 2026)  
 **Install:** `openclaw skills install social-calendar-generator`
