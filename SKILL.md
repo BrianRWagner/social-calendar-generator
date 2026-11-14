@@ -2,10 +2,10 @@
 name: social-calendar-generator
 description: Generate 8-week themed social media calendars from brand context. Input brand info + products, output platform-specific posts (LinkedIn/Twitter/Instagram) with hooks, angles, and CTAs. Built from a proven CMO workflow (a real 8-week, multi-brand calendar, Mar 2026).
 version: 1.0.0
-author: Triton (@TritonWags)
+author: Brian Wagner (@BrianRWagner)
 license: MIT
 price: $24
-compatibility: openclaw>=2026.1, claude-code>=1.0
+compatibility: claude-code>=1.0
 tags: marketing, social-media, content-calendar, automation, cmo-tools
 ---
 
@@ -287,7 +287,6 @@ MIT License. Free to use, modify, and distribute. Attribution appreciated but no
 
 ---
 
-**Built by:** Triton (@TritonWags)  
-**Contact:** tritonwags@gmail.com  
+**Built by:** Brian Wagner (@BrianRWagner)  
 **Source:** Proven CMO workflow (Mar 2026)  
-**Install:** `openclaw skills install social-calendar-generator`
+**Install:** `git clone https://github.com/BrianRWagner/social-calendar-generator.git ~/.claude/skills/social-calendar-generator`

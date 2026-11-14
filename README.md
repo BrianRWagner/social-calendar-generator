@@ -7,8 +7,8 @@ Built from a proven CMO workflow (a real 8-week, multi-brand calendar, Mar 2026)
 ## Quick Start
 
 ```bash
-# Install
-openclaw skills install social-calendar-generator
+# Install (Claude Code)
+git clone https://github.com/BrianRWagner/social-calendar-generator.git ~/.claude/skills/social-calendar-generator
 
 # Use
 "Generate a social calendar for [your brand]"
@@ -42,22 +42,19 @@ Output:
 ## Files
 
 - `SKILL.md` — Full documentation (Claude Code / Cursor / Windsurf)
-- `SKILL-OC.md` — Condensed version (OpenClaw, token-efficient)
 - `references/examples.md` — 3 complete example outputs
 - `README.md` — This file
 
 ## Installation
 
-### OpenClaw
+### Claude Code
 ```bash
-openclaw skills install social-calendar-generator
+git clone https://github.com/BrianRWagner/social-calendar-generator.git ~/.claude/skills/social-calendar-generator
 ```
 
-### Claude Code / Cursor
+### Cursor / Windsurf
 ```bash
-# Clone or download
-# Add to your skills directory
-# Reference in .clawrc or cursor settings
+# Clone or download, then add SKILL.md to your rules directory
 ```
 
 ## Usage
@@ -76,7 +73,7 @@ Provide:
 
 ## Requirements
 
-- OpenClaw >=2026.1 OR Claude Code >=1.0 OR Cursor >=0.40
+- Claude Code >=1.0 OR Cursor >=0.40
 - No API keys required
 - No external dependencies
 
@@ -90,10 +87,9 @@ MIT License. Free to use, modify, distribute.
 
 ## Author
 
-Triton (@TritonWags)  
-Email: tritonwags@gmail.com  
+Brian Wagner ([@BrianRWagner](https://github.com/BrianRWagner))  
 Built from: a real 8-week, multi-brand social calendar workflow (Mar 2026)
 
 ## Support
 
-Issues? Questions? Email tritonwags@gmail.com or find me on Twitter @TritonWags.
+Issues? Questions? Open an issue on this repo: https://github.com/BrianRWagner/social-calendar-generator/issues
