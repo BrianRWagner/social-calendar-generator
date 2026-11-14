@@ -52,6 +52,9 @@ Output:
 git clone https://github.com/BrianRWagner/social-calendar-generator.git ~/.claude/skills/social-calendar-generator
 ```
 
+### Codex, ChatGPT (incl. Dots), Meta Muse, Grok
+Upload or paste `SKILL.md` as the assistant's instructions (Codex: copy the folder into its skills directory, e.g. `~/.agents/skills/`).
+
 ### Cursor / Windsurf
 ```bash
 # Clone or download, then add SKILL.md to your rules directory
@@ -73,7 +76,7 @@ Provide:
 
 ## Requirements
 
-- Claude Code >=1.0 OR Cursor >=0.40
+- Claude Code (native), or any assistant that can follow SKILL.md as instructions: OpenAI Codex, ChatGPT (incl. Dots), Meta Muse, Grok, Cursor
 - No API keys required
 - No external dependencies
 
